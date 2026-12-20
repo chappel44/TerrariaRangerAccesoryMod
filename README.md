@@ -1,22 +1,45 @@
-AI-Assisted Terraria Mods
+
+# AI-Assisted Terraria Mods
 
 A collection of custom Terraria mods created through AI-assisted development, experimentation, and creativity.
 
-This project started with an idea: using AI to bring custom gameplay mechanics and content into Terraria. The main addition is a teleportation ability for the Vortex Armor ranger set, alongside three custom items designed to combine with existing accessories to create different modifications and gameplay possibilities.
+This project started with a simple idea: using AI to bring custom gameplay mechanics and content into Terraria. The main addition is a teleportation ability for the Vortex Armor ranger set, alongside three custom items designed to combine with existing accessories to create different modifications and gameplay possibilities.
 
-One of the most interesting aspects of this project is how AI made it possible to take ideas from concept to playable content without traditional programming or pixel art experience.
+## Features
 
-About the Project
-Gameplay: Custom teleportation ability for the Vortex Armor ranger set.
-Custom Items: Three new items that interact with existing accessories to create different modifications.
-Sprites & Artwork: Generated using PixelLab AI, with the goal of matching Terraria's original pixel-art aesthetic.
-Code: Generated with Claude through AI-assisted, vibe-coded development.
-A Note on AI
+- **Vortex Armor Teleportation:** Adds a custom teleportation ability to the Vortex Armor ranger set.
+- **Three Custom Items:** Introduces three new items that can combine with existing accessories to create different modifications.
+- **Custom Pixel Art:** AI-generated sprites designed to blend in with Terraria's original visual style.
+- **Custom Gameplay Mechanics:** Experiments with new abilities and accessory combinations to expand the Terraria experience.
 
-I want to be transparent about how this project was made. I did not independently write the code or create the artwork by hand. The code was generated with Claude, and the sprites and visual assets were created using PixelLab AI.
+## How It Was Made
 
-My contribution was bringing the ideas together, directing the creative process, experimenting with AI tools, and turning concepts into actual Terraria content.
+This project was created using a combination of AI tools:
 
-That's what makes projects like this exciting to me: AI is opening up creative possibilities that previously required specialized programming and artistic skills. It allows people to imagine new mechanics, create the artwork to support them, and bring entirely new experiences into games they love.
+| Tool | Purpose |
+|---|---|
+| Claude | AI-assisted code generation |
+| PixelLab AI | Sprite and pixel-art generation |
 
-This project is an experiment in that creative process, and an example of what can happen when you combine imagination with AI tools.
+The development process was largely vibe-coded, using AI to translate ideas into functional game mechanics and generate the assets needed to make those ideas feel like a natural part of Terraria.
+
+## Why AI?
+
+One of the most exciting things about AI is how it lowers the barrier to entry for creative projects.
+
+I don't claim to be the programmer behind the generated code or the artist behind the generated sprites. Instead, I used AI as a creative tool to bring ideas to life that I otherwise might not have had the technical skills to create independently.
+
+Being able to come up with a gameplay mechanic, generate the artwork to support it, and turn the concept into an actual playable Terraria mod is what makes this process so exciting.
+
+This project is an example of how AI can empower people to experiment, create, and contribute to the games and communities they enjoy, even without traditional programming or artistic experience.
+
+## Disclaimer
+
+- Code was AI-generated using Claude.
+- Sprites and visual assets were AI-generated using PixelLab AI.
+- This is an independent fan-made project and is not affiliated with or endorsed by Re-Logic.
+- Terraria and its associated assets and trademarks belong to their respective owners.
+
+---
+
+**Built with ideas, experimentation, and AI.**
