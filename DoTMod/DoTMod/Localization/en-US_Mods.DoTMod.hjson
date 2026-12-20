@@ -1,0 +1,17 @@
+Mods: {
+	DoTMod: {
+		Items: {
+			PlagueCharm.DisplayName: Plague Charm
+			PlagueEmblem.DisplayName: Plague Emblem
+			VirulentEmblem.DisplayName: Virulent Emblem
+			RicochetCylinder.DisplayName: Ricochet Cylinder
+			ChaosCylinder.DisplayName: Chaos Cylinder
+		}
+		Buffs: {
+			WitheringVenom: {
+				DisplayName: Withering Venom
+				Description: Losing life over time
+			}
+		}
+	}
+}

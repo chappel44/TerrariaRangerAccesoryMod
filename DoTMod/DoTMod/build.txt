@@ -1,0 +1,4 @@
+displayName = DoT Emblem Mod
+author = You
+version = 0.1
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*

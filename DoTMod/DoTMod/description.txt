@@ -1,0 +1,1 @@
+Adds the Plague Charm (applies a damage-over-time debuff) and the Plague Emblem (Plague Charm + Avenger Emblem).
